@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 10px;
+}
+
+header {
+    background-color: lemonchiffon;
+    display: flow-root;
+}
+
+#spon{
+    float: left;
+    /* display: inline-flex; */
+}
+
+#logo{
+    float: right;
+}
+
+#non-profit {
+    padding: 20px;
+    border-bottom: 1px dashed #91c94d;
+}
+
+#non-profit h2 {
+    color: darkgreen;
+    font-size: 16px;
+}
+
+#non-profit label {
+    display: inline-block;
+    width: 48%;
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+#non-profit input {
+    width: 48%;
+    height: 25px;
+    margin-bottom: 8px;
+}
+
+#non-profit .org-address {
+    width: 96%;
+}
+
+#non-profit .org-city-label,
+#non-profit .org-state-label,
+#non-profit .org-zip-label {
+    width: 32%;
+}
+
+#non-profit .org-city,
+#non-profit .org-state,
+#non-profit .org-zip {
+    width: 32%;
+}
+
+#sponsor {
+    padding: 20px;
+    border-bottom: 1px dashed #91c94d;
+}
+
+#sponsor h2 {
+    color: darkgreen;
+    font-size: 16px;
+}
+
+#sponsor label {
+    display: inline-block;
+    width: 48%;
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+#sponsor input {
+    height: 25px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+}
+
+#sponsor .half {
+    width: 48%;
+}
+
+#sponsor .full {
+    width: 96%;
+}
+
+#sponsor .third {
+    width: 32%;
+}
+
+
+#donation {
+    padding: 20px;
+}
+
+#donation h2 {
+    color: darkgreen;
+    font-size: 16px;
+}
+
+#donation label {
+    display: inline-block;
+    width: 48%;
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+#donation select {
+    width: 48%;
+    height: 25px;
+    box-sizing: border-box;
+}

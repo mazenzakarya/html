@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/sponsers.css">
+</head>
+
+<body>
+    <header id="header">
+        <h1 id="spon">Sponsorship</h1>
+        <img id="logo" src="../assets/building.png" alt="sponsers" width="10%" height="10%">
+    </header>
+    <form method="get" action="#">
+    <section id="non-profit">
+
+        <h2>non-profit organization</h2>
+
+        <label for="org-name">name:</label>
+        <label for="org-phone">phone number:</label>
+        <br>
+
+        <input type="text" class="org-name" name="name" required>
+        <input type="tel" class="org-phone" name="phone" required>
+        <br>
+
+        <label for="org-address">street address:</label>
+        <br>
+        <input type="text" class="org-address" name="address">
+        <br>
+
+        <label class="org-city-label" for="org-city">city:</label>
+        <label class="org-state-label" for="org-state">state:</label>
+        <label class="org-zip-label" for="org-zip">zip code:</label>
+        <br>
+
+        <input type="text" class="org-city" name="city">
+        <input type="text" class="org-state" name="state">
+        <input type="text" class="org-zip" name="zip">
+
+    </section>
+<section id="sponsor">
+
+    <h2>sponsor contact information</h2>
+
+    <label for="first-name">first name:</label>
+    <label for="last-name">last name:</label>
+    <br>
+
+    <input type="text" id="first-name" name="first-name" class="half" required>
+    <input type="text" id="last-name" name="last-name" class="half" required>
+    <br>
+
+    <label for="sponsor-phone">phone number:</label>
+    <label for="email">email address:</label>
+    <br>
+
+    <input type="tel" id="sponsor-phone" name="phone" class="half">
+    <input type="email" id="email" name="email" class="half">
+    <br>
+
+    <label for="sponsor-address">street address:</label>
+    <br>
+
+    <input type="text" id="sponsor-address" name="address" class="full">
+    <br>
+
+    <label for="sponsor-city" class="third">city:</label>
+    <label for="sponsor-state" class="third">state:</label>
+    <label for="sponsor-zip" class="third">zip code:</label>
+    <br>
+
+    <input type="text" id="sponsor-city" name="city" class="third">
+    <input type="text" id="sponsor-state" name="state" class="third">
+    <input type="text" id="sponsor-zip" name="zip" class="third">
+
+</section>
+        
+        <section id="donation">
+
+    <h2>donation</h2>
+
+    <label for="donation-amount">donation amount:</label>
+    <label for="payment-method">payment method:</label>
+    <br>
+
+    <select id="donation-amount" name="donation" class="half">
+        <option value="" selected disabled>-- Select amount --</option>
+        <option value="100">$100</option>
+        <option value="500">$500</option>
+        <option value="1000">$1000</option>
+        <option value="5000">$5000</option>
+        <option value="10000">$10000</option>
+    </select>
+
+    <select id="payment-method" name="method" class="half">
+        <option value="" selected disabled>-- Select payment method --</option>
+        <option value="credit">Credit Card</option>
+        <option value="debit">Debit Card</option>
+        <option value="paypal">PayPal</option>
+    </select>
+
+</section>
+        <input type="submit" value="Submit">
+    
+</form>
+
+</body>
+
+</html>
