@@ -1,0 +1,135 @@
+
+.container {
+    width: 70vw;
+    min-height: 70vh;
+    background-color: green;
+    border: 5px solid blue;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+     transition: transform 0.4s ease-in-out;
+     box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.5);
+}
+ .container:hover {
+    /* transform: perspective(1000px) rotateY(10deg); */
+    transform: skewX(-10deg);
+ }
+ .container:active {
+    transform:  scale(0.7);
+ }
+
+
+
+.images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: flex-start;
+    align-items: center;
+
+    width: 50%;
+    gap: 15px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    max-height: 600px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+/* .images:hover {
+    transform: scale(5);
+} */
+.images img {
+    transition: transform 0.4s ease-in-out;
+}
+
+.images img:hover {
+    transform: scale(1.5);
+}
+.images img:active {
+    transform: scale(3);
+}
+.text {
+    width: 35%;
+    text-align: center;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    column-count: 2;
+     overflow: auto;  
+     max-height: 600px;
+     overflow-y: hidden;  
+
+}
+/* .text p{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    line-break: 2;
+} */
+
+.line {
+    width: 2px;
+    height: 200px;
+    background-color: black;
+    flex-shrink: 0;
+}
+
+/* responsive using media queries */
+
+/* Tablet */
+
+@media screen and (max-width: 900px) {
+
+    .container {
+        width: 95%;
+        height: 500px;
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .images {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .text {
+        gap: 4px;
+        font-size: 13px;
+    }
+
+    .text p {
+        padding: 2px;
+    }
+}
+
+/* Mobile */
+
+
+@media screen and (max-width: 600px) {
+   .container {
+        width: 95%;
+        height: 500px;
+        gap: 12px;
+        padding: 10px;
+    }
+     .container:active {
+    transform:  scale(1);
+ }
+    .images img {
+        transform: rotate(25deg);
+    }
+
+    .images img:active {
+        transform: rotate(0deg) scale(1.1);
+        border: 3px dashed red;
+        z-index: 5;
+    }
+}
+

@@ -1,0 +1,142 @@
+.layout {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    padding: 25px;
+    background-color: white;
+}
+
+.sidebar h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.widget {
+    margin-top: 35px;
+}
+
+.widget h4 {
+    margin-bottom: 12px;
+}
+
+.widget p {
+    font-size: 12px;
+    color: gray;
+    line-height: 1.6;
+}
+
+.small-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+}
+
+.small-gallery img {
+    width: 100%;
+    height: 55px;
+    object-fit: cover;
+}
+
+/* Main Content */
+
+.main-content {
+    min-width: 0;
+}
+
+/* Navbar */
+
+.navbar {
+    height: 32px;
+    background-color: #c9b68a;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* Gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 155px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    opacity: 0.8;
+}
+
+/* Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 15px;
+    }
+
+    .sidebar h1 {
+        margin-bottom: 10px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .widget {
+        display: none;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 160px;
+    }
+
+    .navbar {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}

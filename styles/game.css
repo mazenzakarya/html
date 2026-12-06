@@ -1,0 +1,117 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+main {
+    background-color: #d5deaf;
+    height: 100vh;
+}
+
+.game-container {
+    width: 50%;
+    margin: 50px auto;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+.card {
+    height: 150px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+
+.card input:checked + .card-inner {
+    transform: rotateY(180deg);
+    visibility: visible;
+}
+.card input:checked + .card-inner .card-front {
+    visibility: hidden;
+}
+
+.card input:checked + .card-inner .card-back {
+    visibility: visible;
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.card-front {
+    visibility: visible;
+}
+
+.card-front img,
+.card-back img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border: 2px solid #000;
+    box-sizing: border-box;
+}
+
+.card-back {
+    transform: rotateY(180deg);
+    visibility: hidden;
+}
+
+
+.game-info {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.game-info h2 {
+    font-size: 2.5rem;
+    color: #35452b;
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-box {
+    background-color: #f5f5dc;
+    border: 2px solid #35452b;
+    border-radius: 12px;
+    padding: 15px 25px;
+    min-width: 100px;
+    box-shadow: 3px 3px 0 #35452b;
+}
+
+.stat-box h3 {
+    font-size: 1rem;
+    margin: 0 0 10px;
+    color: #536644;
+}
+
+.stat-box p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+    color: #26351f;
+}
